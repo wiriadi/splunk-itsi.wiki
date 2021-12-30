@@ -1,4 +1,5 @@
-### "Quantile" algorithm:
+"Quantile" algorithm:
+==============================
 * Here, were are actually talking about percentile.
 * It uses percentages expressed as decimal values between 0 and 1 (such as .25, .5, etc) to establish thresholds.
 * Therefore, -1 is invalid threshold. 1.1 is also invalid threshold.
@@ -19,7 +20,8 @@ Let's determine the threshold ranges:
 * 1.00 = 1 * sample_count = 1 * 10 = 10     <=== in the above example, KPI value of 88 sits here.
 
 
-### "Standard Deviation" algorithm:
+"Standard Deviation" algorithm:
+==============================
 * Valid threshold values: can be negative numbers, 0, and positive numbers.
 * The mean value is important here.
 * The values are the number of thresholds above and below the mean at which to set the thresholds. For example, the default (-2, 2) would set two thresholds: two standard deviations below the mean and two above, respectively.
@@ -45,7 +47,8 @@ Let's determine the threshold ranges for the cpu%:
 * -2 = mean - 2*std_dev = 69.1 - 2*8.91 = 51.28
 
 
-### "Range" algorithm:
+"Range" algorithm:
+==============================
 * Focuses on the minimum and maximum data points from your historic data and the span between those values (max – min). Your thresholds then become a multiplier of the span added to the minimum. 
 * Valid threshold values: can be negative numbers, 0, and positive numbers.
 * The span value (the difference between max and min value) is important here.
